@@ -1,0 +1,1 @@
+This page has moved: https://github.com/O-MG/O.MG-Firmware/wiki/Calibration-Upgrade
